@@ -1,0 +1,7 @@
+@model OnlineExamSystem.Models.User
+<h2>Register</h2>
+@using (Html.BeginForm()) {
+    <p>Username: @Html.TextBoxFor(m => m.Username)</p>
+    <p>Password: @Html.PasswordFor(m => m.Password)</p>
+    <input type="submit" value="Register" />
+}
